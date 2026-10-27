@@ -1,6 +1,4 @@
 # Secrets
-.env
-.env.*
 !.env.example
 
 # Python
@@ -19,4 +17,4 @@ backend/data/
 # OS
 .DS_Store
 .idea/
-.vscode/
+node_modules

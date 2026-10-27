@@ -17,6 +17,8 @@ from .errors import ApiError
 from .config import settings
 from .db import init_db
 
+
+
 logging.basicConfig(level=logging.INFO)
 
 
