@@ -28,7 +28,7 @@
     "zustand": "^5.0.16"
   },
   "scripts": {
-    "start": "expo start",
+    "start": "node init && expo start",
     "android": "expo run:android",
     "ios": "expo run:ios"
   },
